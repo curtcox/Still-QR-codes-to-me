@@ -42,6 +42,7 @@ From the roadmap's first "Then".
 From the roadmap's last "Then".
 
 - [ ] Natural-language descriptions mapped to constrained recipes ^nl-recipes
-- [ ] Optional generated textures and illustrations through local models or configured providers ^generated-textures needs:decide who:curt
+- [-] Optional generated textures and illustrations through local models or configured providers ^generated-textures needs:decide who:curt
+  Owner 2026-12-16 (asked in session): not now; the app stays offline with no model
 - [ ] Search combinations for visual objectives under scan checks, with exact recipe provenance ^objective-search
 - [ ] QR-conditioned scene generation, negative-space motifs and controlled distortion for image integration ^qr-scenes
