@@ -1,6 +1,6 @@
 # Still QR: work
 
-The work list for this repository, in [Tasklines](https://github.com/curtcox/todo/blob/v0.1.0/docs/formats/tasklines.md):
+The work list for this repository, in [Tasklines](https://github.com/curtcox/todo/blob/v0.2.0/docs/formats/tasklines.md):
 the only record of what is done and what is left. [docs/ROADMAP.md](docs/ROADMAP.md) holds the
 collection strategy; [docs/RESEARCH.md](docs/RESEARCH.md), [docs/STYLE-ATLAS.md](docs/STYLE-ATLAS.md)
 and [docs/STYLE-RESEARCH-2.md](docs/STYLE-RESEARCH-2.md) the research behind it. Agents: see "Work
