@@ -47,5 +47,6 @@ From the roadmap's last "Then".
   Owner 2026-12-16 (asked in session): not now; the app stays offline with no model
 - [ ] Search combinations for visual objectives under scan checks, with exact recipe provenance ^objective-search
 - [ ] QR-conditioned scene generation, negative-space motifs and controlled distortion for image integration ^qr-scenes
-- [ ] Say in the docs what has not been tried on real hardware: scanning across phones and on paper ^untested-hardware who:claude needs:docs
+- [x] Say in the docs what has not been tried on real hardware: scanning across phones and on paper ^untested-hardware who:claude needs:docs done:2026-12-31
   Owner 2026-12-31 (asked in session): close the small device checks and say in the docs what has not been tried on real hardware. A bug report reopens it.
+  Done 2026-12-31: README.md, "Not tried on real hardware".

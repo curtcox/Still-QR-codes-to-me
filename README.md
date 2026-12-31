@@ -149,6 +149,11 @@ These are independently composable techniques, not an assertion of historical no
 
 Before production use, test the actual printed material or screen with several phones, at the intended distance and lighting. Foil, embroidery, reflective substrates, low-resolution printing, perspective, camera motion, and physical wear are not simulated here. Preview and downloaded artwork are upright.
 
+## Not tried on real hardware
+
+The codes are checked by decoding software, not by a range of real phones, and not from printed paper. If you see a problem there, please open an issue.
+Before printing many copies, scan one with the phones you care about.
+
 ## Extend the collection
 
 See [the extension guide](docs/EXTENDING.md) for the recipe contract, custom module renderers, and the optional future AI asset boundary. See [the roadmap](docs/ROADMAP.md) for the larger collection strategy.
