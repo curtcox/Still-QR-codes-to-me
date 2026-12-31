@@ -32,7 +32,8 @@ From the roadmap's "Next".
 
 From the roadmap's first "Then".
 
-- [ ] A device and print test matrix ^device-matrix needs:ops who:curt
+- [-] A device and print test matrix ^device-matrix needs:ops who:curt
+  Owner 2026-12-31 (asked in session): close the small device checks and say in the docs what has not been tried on real hardware. A bug report reopens it.
 - [ ] Measure perspective, noise, JPEG compression, lighting gradients, occlusion, dot gain and physical size at a given DPI ^robustness
 - [ ] Worker-based browser scanning for dense codes and maximum-size exports ^worker-scan
 - [ ] Reproducible scan reports kept with style contributions, naming the exact payloads and conditions ^scan-reports
@@ -46,3 +47,5 @@ From the roadmap's last "Then".
   Owner 2026-12-16 (asked in session): not now; the app stays offline with no model
 - [ ] Search combinations for visual objectives under scan checks, with exact recipe provenance ^objective-search
 - [ ] QR-conditioned scene generation, negative-space motifs and controlled distortion for image integration ^qr-scenes
+- [ ] Say in the docs what has not been tried on real hardware: scanning across phones and on paper ^untested-hardware who:claude needs:docs
+  Owner 2026-12-31 (asked in session): close the small device checks and say in the docs what has not been tried on real hardware. A bug report reopens it.
